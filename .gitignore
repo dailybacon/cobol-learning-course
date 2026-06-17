@@ -1,0 +1,39 @@
+# Compiled COBOL / build output
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.lst
+
+# Linux/macOS binaries (no extension) produced by `cobc -x`
+**/hello
+**/homework
+**/greeting
+**/calculator
+**/conditions
+**/loops
+**/paragraphs
+**/strings
+**/tables
+**/copybooks
+**/seqfiles
+**/indexed
+**/sortmerge
+**/mainprog
+**/reports
+**/errorhandling
+**/embedsql
+**/screens
+**/batch
+
+# Data files produced at runtime
+*.dat.bak
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Claude Code
+.claude/
